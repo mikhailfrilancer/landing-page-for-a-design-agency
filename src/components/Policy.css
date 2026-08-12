@@ -1,0 +1,76 @@
+.policy-page {
+  background-color: #f9f9f9;
+  padding: 60px 0;
+  min-height: 100vh;
+}
+
+.back-button {
+  display: inline-block;
+  background: #3058c9;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 40px;
+  font-family: inherit;
+  font-size: 16px;
+  transition: opacity 0.2s;
+}
+
+.back-button:hover {
+  opacity: 0.9;
+}
+
+.policy-text {
+  background: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.policy-text h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.policy-text h2 {
+  font-size: 20px;
+  margin: 30px 0 15px;
+  color: #1a1a1a;
+}
+
+.policy-text p, .policy-text li {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.policy-text ul {
+  padding-left: 20px;
+  list-style-type: none;
+}
+
+.policy-text a {
+  color: #3058c9;
+  text-decoration: none;
+}
+
+.policy-text a:hover {
+  text-decoration: underline;
+}
+
+/* Адаптив для мобилок */
+@media (max-width: 768px) {
+  .policy-text {
+    padding: 20px;
+  }
+  
+  .policy-text h1 {
+    font-size: 22px;
+  }
+}

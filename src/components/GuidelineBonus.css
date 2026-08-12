@@ -1,0 +1,71 @@
+/*БАЗОВЫЕ СТИЛИ СЕКЦИИ*/
+.guideline-bonus {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.guideline-bonus .section-title {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+/*СЕТКА КОНТЕНТА (GRID / FLEX) */
+.guideline-content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.guideline-image {
+  flex: 1;
+}
+
+.guideline-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.guideline-text {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/*ОФОРМЛЕНИЕ ТЕКСТОВЫХ БЛОКОВ*/
+.blue-card {
+  background-color: #3058c9; /* Цвет пипеткой с макета */
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 4px;
+}
+
+.blue-card h3 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.blue-card p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.info-description p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+@media (max-width: 992px) {
+  .guideline-content {
+    flex-direction: column; 
+  }
+  
+  .guideline-bonus .section-title {
+    text-align: center;
+  }
+}

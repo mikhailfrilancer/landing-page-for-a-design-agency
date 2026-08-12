@@ -1,0 +1,58 @@
+.about-brand {
+  background: #ffffff;
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: #0f172a;
+  margin: 0 0 2.5rem 0;
+  text-align: left;
+  font-weight: 700;
+}
+
+.about-brand__content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-brand__image {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-brand__image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.about-brand__text {
+  flex: 1.2; 
+}
+
+.about-brand__text p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 1.25rem;
+}
+
+.about-brand__text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Адаптив: на мобильных картинка сверху, текст снизу */
+@media (max-width: 768px) {
+  .about-brand__content {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .about-brand__text {
+    flex: 1;
+  }
+}

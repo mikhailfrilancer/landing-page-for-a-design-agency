@@ -1,0 +1,145 @@
+.pricing {
+  background: #ffffff;
+  padding: 5rem 0;
+}
+
+.pricing__title {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  color: #0f172a;
+  margin: 0 0 2.5rem 0;
+  text-align: right;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pricing__content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.pricing__left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pricing__left p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #334155;
+  margin: 0;
+}
+
+
+.pricing__banner {
+  background: #1e40af; 
+  color: #ffffff;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+.pricing__banner p {
+  color: #ffffff;
+}
+.pricing__right img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  object-fit: cover;
+}
+
+
+@media (max-width: 900px) {
+  .pricing__title {
+    text-align: left;
+    margin-bottom: 2rem;
+  }
+  .pricing__content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .pricing__right {
+    order: -1; 
+  }
+}
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-content {
+  position: relative;
+  background: #fff;
+  max-width: 1000px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #fff;
+  border: none;
+  font-size: 35px;
+  cursor: pointer;
+  z-index: 10;
+  line-height: 1;
+}
+
+/* Слайдер */
+.slider-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  display: flex;
+  align-items: center;
+}
+
+.slider-track img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.slider-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.slider-nav:hover { background: rgba(255, 255, 255, 0.4); }
+.prev { left: 10px; border-radius: 0 5px 5px 0; }
+.next { right: 10px; border-radius: 5px 0 0 5px; }
+
+.modal-info {
+  padding: 2rem;
+}
+
+.modal-info h3 { font-size: 1.8rem; margin-bottom: 0.5rem; }

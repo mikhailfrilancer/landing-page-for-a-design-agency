@@ -1,0 +1,76 @@
+.guarantees {
+  position: relative;
+  padding: 100px 0;
+  min-height: 800px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+/* Затемнение фона для лучшей читаемости текста */
+.guarantees::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5); 
+  z-index: 1;
+}
+
+.guarantees .container {
+  position: relative;
+  z-index: 2;
+}
+
+.guarantees__title {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 80px;
+  font-weight: 500;
+}
+
+.guarantees__grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.benefit-item {
+  flex: 1;
+  display: flex;
+  flex-direction: row; 
+  align-items: flex-start; 
+  gap: 15px;
+}
+
+.benefit-number {
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 300;
+  color: #fff; 
+  flex-shrink: 0;
+  align-self: flex-start; 
+}
+
+.benefit-text {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #fff;
+  margin: 0;
+  margin-top: 1.5rem; 
+}
+
+.item-5 {
+  flex: 1.5;
+}
+@media (max-width: 600px) {
+  .benefit-text {
+    margin-top: 0.5rem; 
+  }
+  .benefit-number {
+    font-size: 36px;
+  }
+}

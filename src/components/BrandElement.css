@@ -1,0 +1,83 @@
+.brand-element {
+  background: #ffffff;
+  padding: 4rem 0 5rem;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: #0f172a;
+  margin: 0 0 3.5rem 0;
+  text-align: left;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.elements-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.element-item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.element-num {
+  font-size: 3.5rem;
+  font-weight: 300;
+  color: #0f172a;
+  line-height: 1;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.element-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 2.5rem; 
+}
+
+.element-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.4;
+  max-width: 140px;
+}
+
+.element-desc {
+  font-size: 0.9rem;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Адаптив */
+@media (max-width: 1024px) {
+  .elements-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .elements-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .element-item {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .element-text-wrapper {
+    margin-top: 0.5rem;
+  }
+  .element-title {
+    max-width: none;
+  }
+}

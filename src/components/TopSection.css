@@ -1,0 +1,65 @@
+.top-section {
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: background-image 0.3s ease;
+}
+
+.bg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+@media (min-width: 1201px) {
+  .top-section {
+    background-image: url('../assets/images/hero-1200.png');
+    color: #000000;
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 993px) {
+  .top-section {
+    background-image: url('../assets/images/hero-992.png');
+    color: #000000;
+  }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+  .top-section {
+    background-image: url('../assets/images/hero-768.png');
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 768px) and (min-width: 577px) {
+  .top-section {
+    background-image: url('../assets/images/hero-576.png');
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 576px) {
+  .top-section {
+    background-image: url('../assets/images/hero-360.png');
+    color: #ffffff;
+  }
+}
